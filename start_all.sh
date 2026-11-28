@@ -16,6 +16,11 @@ if [ -x "$HOME/test_peak_handshake.sh" ]; then
   bash "$HOME/test_peak_handshake.sh"
 fi
 
+if [ -f "$HOME/builds/rock_dragon_peak_project/sync_high_signal_alerts.py" ]; then
+  echo "=== Syncing High-Signal Drive Queue ==="
+  python3 "$HOME/builds/rock_dragon_peak_project/sync_high_signal_alerts.py"
+fi
+
 for script in "$HOME/spirit_monitor.py" "$HOME/builds/constant_pulse.py" "$HOME/builds/master.py"; do
   if [ -f "$script" ]; then
     echo "=== Running $(basename "$script") ==="

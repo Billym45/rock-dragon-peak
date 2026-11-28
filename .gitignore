@@ -1,0 +1,12 @@
+
+# Local runtime state, logs, databases, and Drive feeds
+logs/
+incoming_drive/
+*.db
+*.sqlite*
+gdrive_live*.json
+gdrive_clean.json
+seen_drive_ids.json
+*.bak
+__pycache__/
+*.pyc
